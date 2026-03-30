@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M5 Holding</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css" media="all">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="bg-corp">
+        <div class="d-lg-block d-none border-bottom border-light pt-5 pb-3 text-white">
+            <div class="container">
+                <div class="row text-xs justify-content-between d-lg-flex d-none">
+                    <div class="col-lg-1">
+                        <div class="w-100 h-100">
+                            <img src="icons/main-icons/logo.svg" alt="" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="w-100 h-100">
+                            <p class="mb-0 d-flex  gap-2">
+                                <span><i class="fa-solid fa-location-dot"></i></span>
+                                <span>адрес Ферганская область, г. Фергана, ул. Ахмада Яссавий 7А</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="w-100 h-100">
+                            <a href="tel:+998901557888" class="d-flex gap-2">
+                                <span>
+                                    <i class="fa-solid fa-phone"></i>
+                                </span>
+                                <span>+998 90 155 78 88</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-xxl-2 col-lg-3">
+                        <div class="w-100 h-100">
+                            <a href="mailto:info@m5-holding.uz" class="d-flex gap-2">
+                                <span>
+                                    <i class="fa-solid fa-envelope"></i>
+                                </span>
+                                <span>
+                                    info@m5-holding.uz
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-1">
+                        <div class="w-100 h-100 d-flex  gap-2">
+                            <i class="fa-solid fa-magnifying-glass pt-1"></i>
+                            <div class="dropdown">
+                                <button class="border-0 bg-transparent p-0 text-white dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    RU<i class="fa-solid fa-angle-down ms-1"></i>
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Английский</a></li>
+                                    <li><a class="dropdown-item" href="#">Узбекский</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar  navbar-expand-lg">
+            <div class="container">
+                <div class="d-lg-none w-100 d-flex justify-content-between align-items-center">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="icons/main-icons/logo.svg" alt="" class="logo">
+                    </a>
+                    <div class="d-flex align-items-center gap-3">
+                        <i class="fa-solid fa-magnifying-glass  text-white"></i>
+                        <div class="dropdown">
+                            <button class="border-0 bg-transparent p-0 text-white dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                RU<i class="fa-solid fa-angle-down ms-1"></i>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Английский</a></li>
+                                <li><a class="dropdown-item" href="#">Узбекский</a></li>
+                            </ul>
+                        </div>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto py-3 gap-lg-5">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">О компании</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="catalog.html">Продукция</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html#contacts">Контакты</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html#filials">Филиалы</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class=" py-5" style="background: url('images/home-page/banner-bg.png') no-repeat center/cover;">
+            <div class="container banner position-relative">
+                <div class="slick-slider banner py-lg-5">
+                    <div class="slider-item px-1">
+
+                        <div class="row justify-content-between w-100">
+                            <div class="col-lg-4">
+                                <div class="w-100">
+                                    <h3 class="text-2xl text-corp mb-4 text-uppercase pt-lg-5">
+                                        <span class="fw-bold">Оборудование</span>
+                                        которое усливает
+                                        продажи
+                                    </h3>
+                                    <a href="catalog.html" class="btn btn-outline-secondary">Подробнее</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <div class="w-100">
+                                    <img src="images/home-page/banner-picture.png" alt="" class="img-fluid">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="slider-item px-1">
+
+                        <div class="row justify-content-between w-100">
+                            <div class="col-lg-4">
+                                <div class="w-100">
+                                    <h3 class="text-2xl text-corp mb-4 text-uppercase pt-lg-5">
+                                        <span class="fw-bold">Оборудование</span>
+                                        которое усливает
+                                        продажи
+                                    </h3>
+                                    <a href="catalog.html" class="btn btn-outline-secondary">Подробнее</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <div class="w-100">
+                                    <img src="images/home-page/banner-picture.png" alt="" class="img-fluid">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="slider-item px-1">
+
+                        <div class="row justify-content-between w-100">
+                            <div class="col-lg-4">
+                                <div class="w-100">
+                                    <h3 class="text-2xl text-corp mb-4 text-uppercase pt-lg-5">
+                                        <span class="fw-bold">Оборудование</span>
+                                        которое усливает
+                                        продажи
+                                    </h3>
+                                    <a href="catalog.html" class="btn btn-outline-secondary">Подробнее</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <div class="w-100">
+                                    <img src="images/home-page/banner-picture.png" alt="" class="img-fluid">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-corp text-white py-5">
+            <div class="container">
+                <h3 class="text-center mb-5 text-xl px-lg-5 pb-lg-5">
+                    M5 Holding ™ — крупнейший в Узбекистане поставщик холодильного оборудования с широким ассортиментом и покупателями более чем в 10 регионах
+                </h3>
+                <div class="row gy-4">
+                    <div class="col-lg-3">
+                        <div class="w-100 h-100 d-flex flex-column align-items-center">
+                            <span class="text-2xl fw-bold">>500</span>
+                            <p class="text-sm">видов обородувания</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="w-100 h-100 d-flex flex-column align-items-center">
+                            <span class="text-2xl fw-bold">~200</span>
+                            <p class="text-sm">численность сотрудников</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="w-100 h-100 d-flex flex-column align-items-center">
+                            <span class="text-2xl fw-bold">~180 тыс м2</span>
+                            <p class="text-sm">производственные площади</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="w-100 h-100 d-flex flex-column align-items-center">
+                            <span class="text-2xl fw-bold">>12</span>
+                            <p class="text-sm">регионов продаж</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5">
+            <div class="container">
+                <div class="row gy-4">
+                    <div class="col-lg-4">
+                        <div class="w-100">
+                            <h3 class="text-corp text-2xl fw-semibold">
+                                Продукция
+                            </h3>
+                            <a href="catalog.html" class="d-flex text-dirt-2 align-items-center gap-2 text-sm"><span>Перейти в каталог</span> <i class="bi bi-chevron-right text-gray-2"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="w-100 border-start ps-3">
+                            <ul class="list-unstyled text-dirt-2 pt-lg-3 text-sm">
+                                <li class="mb-3">
+                                    <a href="category.html">
+                                        Холодильное оборудование
+                                    </a>
+
+                                </li>
+                                <li class="mb-3">
+                                    <a href="category.html">
+                                        Аксессуары
+                                    </a>
+                                </li>
+                                <li class="mb-3">
+                                    <a href="category.html">
+                                        Кассовые боксы и прилавки
+                                    </a>
+
+                                </li>
+                                <li>
+                                    <a href="category.html">
+                                        Торговое оборудование
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-corp py-5 text-white">
+            <div class="container">
+                <h3 class="text-2xl fw-semibold mb-lg-0 mb-5">
+                    Новые товары
+                </h3>
+                <div class="position-relative">
+                    <div class="d-lg-flex d-none justify-content-end mb-4">
+                        <button class="slider-prev border-0 bg-transparent"><i class="bi text-white fs-1 bi-arrow-left-square-fill"></i></button>
+                        <button class="slider-next border-0 bg-transparent"><i class="bi text-white fs-1 bi-arrow-right-square-fill"></i></button>
+                    </div>
+                    <div class="slick-slider products">
+                        <div class="slider-item px-2">
+                            <a href="product.html" class="d-block w-100">
+                                <div class="w-100 bg-white position-relative d-flex align-items-center justify-content-center p-4 rounded-2">
+                                    <img src="icons/main-icons/new.svg" alt="" class="label position-absolute top-0">
+                                    <img src="images/home-page/products/1.png" alt="" class="img-fluid product-slider-img">
+                                </div>
+                                <p class="text-center lh-sm text-sm mt-3">
+                                    Шкаф холодильный ШХ-1,2 с распашной стеклянной дверью
+                                </p>
+                            </a>
+                        </div>
+                        <div class="slider-item px-2">
+                            <a href="product.html" class="d-block w-100">
+                                <div class="w-100 bg-white position-relative d-flex align-items-center justify-content-center p-4 rounded-2">
+                                    <img src="icons/main-icons/new.svg" alt="" class="label position-absolute top-0">
+                                    <img src="images/home-page/products/2.png" alt="" class="img-fluid product-slider-img">
+                                </div>
+                                <p class="text-center lh-sm text-sm mt-3">
+                                    Шкаф холодильный ШХ-1,2 с распашной стеклянной дверью
+                                </p>
+                            </a>
+                        </div>
+                        <div class="slider-item px-2">
+                            <a href="product.html" class="d-block w-100">
+                                <div class="w-100 bg-white position-relative d-flex align-items-center justify-content-center p-4 rounded-2">
+                                    <img src="icons/main-icons/new.svg" alt="" class="label position-absolute top-0">
+                                    <img src="images/home-page/products/3.png" alt="" class="img-fluid product-slider-img">
+                                </div>
+                                <p class="text-center lh-sm text-sm mt-3">
+                                    Шкаф холодильный ШХ-1,2 с распашной стеклянной дверью
+                                </p>
+                            </a>
+                        </div>
+                        <div class="slider-item px-2">
+                            <a href="product.html" class="d-block w-100">
+                                <div class="w-100 bg-white position-relative d-flex align-items-center justify-content-center p-4 rounded-2">
+                                    <img src="icons/main-icons/new.svg" alt="" class="label position-absolute top-0">
+                                    <img src="images/home-page/products/4.png" alt="" class="img-fluid product-slider-img">
+                                </div>
+                                <p class="text-center lh-sm text-sm mt-3">
+                                    Шкаф холодильный ШХ-1,2 с распашной стеклянной дверью
+                                </p>
+                            </a>
+                        </div>
+                        <div class="slider-item px-2">
+                            <a href="product.html" class="d-block w-100">
+                                <div class="w-100 bg-white position-relative d-flex align-items-center justify-content-center p-4 rounded-2">
+                                    <img src="icons/main-icons/new.svg" alt="" class="label position-absolute top-0">
+                                    <img src="images/home-page/products/2.png" alt="" class="img-fluid product-slider-img">
+                                </div>
+                                <p class="text-center lh-sm text-sm mt-3">
+                                    Шкаф холодильный ШХ-1,2 с распашной стеклянной дверью
+                                </p>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="d-lg-none d-flex justify-content-center mt-4">
+                        <button class="slider-prev border-0 bg-transparent"><i class="bi text-white fs-1 bi-arrow-left-square-fill"></i></button>
+                        <button class="slider-next border-0 bg-transparent"><i class="bi text-white fs-1 bi-arrow-right-square-fill"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="position-relative text-corp">
+            <img src="images/home-page/section-bg.png" alt="" class="img-fluid w-100 bg-img-height object-fit-cover d-lg-block d-none">
+            <img src="images/home-page/section-bg-mobile.png" alt="" class="img-fluid w-100 bg-img-height object-fit-cover d-lg-none">
+            <div class="overlay-bg-white position-absolute top-0 left-0 z-1 w-100 h-100 d-lg-none d-block"></div>
+            <div class="position-absolute top-0 left-0 z-2 w-100 h-100 d-flex align-items-center justify-content-center">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-6">
+                            <div class="w-100">
+                                <h3 class=" text-2xl fw-semibold">Охлаждаемые стелажжи</h3>
+                                <p class="text-xl">Тысячи вариантов</p>
+                                <ul class="list-unstyled text-md fw-semibold">
+                                    <li class="d-flex gap-3 align-items-center mb-4">
+                                        <img src="icons/pages-home/section-1/1.svg" alt="" class="img-fluid icon-size-lg">
+                                        <span>
+                                            Упрощает труд профессионалов
+                                        </span>
+                                    </li>
+                                    <li class="d-flex gap-3 align-items-center mb-4">
+                                        <img src="icons/pages-home/section-1/2.svg" alt="" class="img-fluid icon-size-lg">
+                                        <span>
+                                            Сохраняют свежесть продуктов
+                                        </span>
+                                    </li>
+                                    <li class="d-flex gap-3 align-items-center mb-4">
+                                        <img src="icons/pages-home/section-1/3.svg" alt="" class="img-fluid icon-size-lg">
+                                        <span>
+                                            Берегут деньги владельцев бизнеса
+                                        </span>
+                                    </li>
+                                </ul>
+                                <p class="text-md fw-semibold p-4 rounded-3 bg-corp text-white">Минимальная стоимость владения -
+                                    максимальная выгода для пользователя</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5 position-relative">
+            <img src="images/advantages/1.png" alt="" class="img-advantages-1 position-absolute">
+            <img src="images/advantages/2.png" alt="" class="img-advantages-2 d-lg-block d-none position-absolute">
+            <img src="images/advantages/3.png" alt="" class="img-advantages-3 d-lg-block d-none position-absolute">
+            <div class="container">
+                <h3 class="text-center fw-semibold text-2xl mb-5 text-corp">
+                    Преимущества
+                </h3>
+                <div class="row pt-lg-5 justify-content-lg-end justify-content-center">
+                    <div class="col-lg-7">
+                        <div class="w-100">
+                            <ul class="list-unstyled text-sm lh-sm">
+                                <li class="d-flex align-items-center flex-lg-row flex-column justify-content-center text-lg-start text-center gap-3 mb-4">
+                                    <img src="icons/advantages/1.svg" alt="" class="img-fluid icon-size-md">
+                                    <div class="">
+                                        <p class="text-md fw-semibold text-corp mb-0">
+                                            Прямые поставки
+                                        </p>
+                                        <p class="mb-0 text-gray-3">
+                                            Мы являемся официальными представителями более 13 компаний России, Турции и Китая.
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-center flex-lg-row flex-column justify-content-center text-lg-start text-center gap-3 mb-4">
+                                    <img src="icons/advantages/2.svg" alt="" class="img-fluid icon-size-md">
+                                    <div class="">
+                                        <p class="text-md fw-semibold text-corp mb-0">
+                                            Гарантия качества
+                                        </p>
+                                        <p class="mb-0 text-gray-3">
+                                            Перед поставкой оборудования клиенту, мы тщательно проверяем полученные товары, предоставляя только качественное и проверенное оборудование.
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-center flex-lg-row flex-column justify-content-center text-lg-start text-center gap-3 mb-4">
+                                    <img src="icons/advantages/3.svg" alt="" class="img-fluid icon-size-md">
+                                    <div class="">
+                                        <p class="text-md fw-semibold text-corp mb-0">
+                                            Выгодные цены
+                                        </p>
+                                        <p class="mb-0 text-gray-3">
+                                            Являясь официальными импортерами, мы предоставляем оборудование по лучшим ценам в Узбекистане.
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-center flex-lg-row flex-column justify-content-center text-lg-start text-center gap-3 mb-4">
+                                    <img src="icons/advantages/4.svg" alt="" class="img-fluid icon-size-md">
+                                    <div class="">
+                                        <p class="text-md fw-semibold text-corp mb-0">
+                                            Проектирование магазина
+                                        </p>
+                                        <p class="mb-0 text-gray-3">
+                                            Мы проектируем магазины по желаниям клиента, а также можем предложить свои варианты проектировки, выгодные клиенту
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-center flex-lg-row flex-column justify-content-center text-lg-start text-center gap-3 mb-4">
+                                    <img src="icons/advantages/5.svg" alt="" class="img-fluid icon-size-md">
+                                    <div class="">
+                                        <p class="text-md fw-semibold text-corp mb-0">
+                                            Доступность
+                                        </p>
+                                        <p class="mb-0 text-gray-3">
+                                            Все показанные товары на сайте и в каталоге всегда есть в наличии по самым выгодным ценам.
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-center flex-lg-row flex-column justify-content-center text-lg-start text-center gap-3 mb-4">
+                                    <img src="icons/advantages/6.svg" alt="" class="img-fluid icon-size-md">
+                                    <div class="">
+                                        <p class="text-md fw-semibold text-corp mb-0">
+                                            Только эффективное и современное оборудование
+                                        </p>
+                                        <p class="mb-0 text-gray-3">
+                                            Наша компания всегда следит за последними трендами и новинками, постоянно пополняя и обновляя ассортимент лучшим и передовыми холодильным, стеллажным, а
+                                            также кухонным оборудованием.
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-center flex-lg-row flex-column justify-content-center text-lg-start text-center gap-3 mb-4">
+                                    <img src="icons/advantages/7.svg" alt="" class="img-fluid icon-size-md">
+                                    <div class="">
+                                        <p class="text-md fw-semibold text-corp mb-0">
+                                            Доставка и установка по всему Узбекистану бесплатно
+                                        </p>
+                                        <p class="mb-0 text-gray-3">
+                                            Мы осуществляем доставку и установку оборудования по всему Узбекистану бесплатно, поэтому вы с уверенностью можете заказать оборудование из любой точки
+                                            страны.
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-center flex-lg-row flex-column justify-content-center text-lg-start text-center gap-3 mb-4">
+                                    <img src="icons/advantages/8.svg" alt="" class="img-fluid icon-size-md">
+                                    <div class="">
+                                        <p class="text-md fw-semibold text-corp mb-0">
+                                            Квалифицированная консультация
+                                        </p>
+                                        <p class="mb-0 text-gray-3">
+                                            Мы проводим квалифицированную консультацию, где профессиональные проектировщики рассматривают ваш магазин, показывают слабые зоны и предлагают варианты их
+                                            решения.
+                                        </p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-10">
+                        <img src="images/advantages/3.png" alt="" class="img-fluid d-lg-none">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5 bg-corp text-white">
+            <div class="container">
+                <h3 class="text-2xl mb-5 fw-semibold text-lg-start text-center">
+                    Наши клиенты
+                </h3>
+                <div class="position-relative pt-lg-5">
+                    <div class="slick-slider companies">
+                        <div class="slider-item px-2 d-flex align-items-center justify-content-center">
+                            <img src="icons/clients/1.svg" alt="" class="img-fluid ">
+                        </div>
+                        <div class="slider-item px-2 d-flex align-items-center justify-content-center">
+                            <img src="icons/clients/2.svg" alt="" class="img-fluid ">
+                        </div>
+                        <div class="slider-item px-2 d-flex align-items-center justify-content-center">
+                            <img src="icons/clients/3.svg" alt="" class="img-fluid ">
+                        </div>
+                        <div class="slider-item px-2 d-flex align-items-center justify-content-center">
+                            <img src="icons/clients/2.svg" alt="" class="img-fluid ">
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-center gap-3 mt-5">
+                        <button class="slider-prev border-0 bg-transparent"><i class="bi text-white fs-1 bi-arrow-left-square-fill"></i></button>
+                        <button class="slider-next border-0 bg-transparent"><i class="bi text-white fs-1 bi-arrow-right-square-fill"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5 ">
+            <div class="container">
+                <h3 class="text-2xl mb-5 fw-semibold text-lg-start text-center">
+                    Наши партнеры
+                </h3>
+                <div class="position-relative pt-lg-5">
+                    <div class="slick-slider companies">
+                        <div class="slider-item px-2 d-flex align-items-center justify-content-center">
+                            <img src="icons/partners/1.svg" alt="" class="img-fluid ">
+                        </div>
+                        <div class="slider-item px-2 d-flex align-items-center justify-content-center">
+                            <img src="icons/partners/2.svg" alt="" class="img-fluid ">
+                        </div>
+                        <div class="slider-item px-2 d-flex align-items-center justify-content-center">
+                            <img src="icons/partners/3.svg" alt="" class="img-fluid ">
+                        </div>
+                        <div class="slider-item px-2 d-flex align-items-center justify-content-center">
+                            <img src="icons/partners/2.svg" alt="" class="img-fluid ">
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-center gap-3 mt-5">
+                        <button class="slider-prev border-0 bg-transparent"><i class="bi text-corp fs-1 bi-arrow-left-square-fill"></i></button>
+                        <button class="slider-next border-0 bg-transparent"><i class="bi text-corp fs-1 bi-arrow-right-square-fill"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-corp py-5 text-white text-sm">
+        <div class="container">
+            <div class=" border-bottom border-light">
+                <div class="row gy-5 justify-content-between ">
+                    <div class="col-xl-3 col-lg-6">
+                        <div class="w-100">
+                            <p class="fw-semibold">
+                                Навигация
+                            </p>
+                            <ul class="list-unstyled mb-0">
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Главная
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        О компании
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Наша продукция
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Контакты
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-6">
+                        <div class="w-100">
+                            <p class="fw-semibold">
+                                Продукция
+                            </p>
+                            <ul class="list-unstyled mb-0">
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Холодильное оборудование
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Торговое оборудование
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Аксессуары
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Кассовые боксы и прилавки
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-6">
+                        <div class="w-100 pe-lg-5">
+                            <p class="fw-semibold">
+                                Сервис и поддержка
+                            </p>
+                            <ul class="list-unstyled mb-0">
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Найти авторизованный сервисный центр
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Скачайте документы и рекламные материалы
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Сообщите о неисправности оборудования 
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-6">
+                        <div class="w-100">
+                            <p class="fw-semibold">
+                                Социальные сети
+                            </p>
+                            <ul class="list-unstyled mb-0">
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        <i class="fa-brands fa-telegram"></i> Telegram
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        <i class="fa-brands fa-facebook"></i>
+                                        Facebook
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        <i class="fa-brands fa-instagram"></i>
+                                        Instagram
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <a href="tel:+998901557888" class="text-xl d-block text-lg-end text-center mt-lg-5">+998 90 155 78 88</a>
+
+            </div>
+            <img src="icons/main-icons/logo.svg" alt="" class="mt-5 mb-3">
+            <p class="d-flex gap-1">
+                <i class="fa-regular fa-copyright"></i>
+                <span>2026 Авторские права M5 HOLDING.. <br>
+                    Все права защищены.</span>
+            </p>
+            <p>
+                Ферганская область, г. Фергана, ул. Ахмада Яссавий 7А
+            </p>
+            <ul class="list-unstyled">
+                <li>
+                    <a href="#">
+                        Политика конфиденциальности
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        Политика обработки персональных данных.
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        Товар сертифицирован.
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        Услуги лицензированы
+                    </a>
+                </li>
+            </ul>
+            <p>
+                При использовании материалов сайта ссылка обязательна.
+            </p>
+            <p>
+                Если Вы заметили ошибку или опечатку, выделите некорректную часть текста на странице и нажмите Ctrl+Enter, чтобы уведомить нас об этом.
+            </p>
+        </div>
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://kit.fontawesome.com/ab16f4767e.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

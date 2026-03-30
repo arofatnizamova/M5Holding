@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M5 Holding</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css" media="all">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="bg-corp">
+        <div class="d-lg-block d-none border-bottom border-light pt-5 pb-3 text-white">
+            <div class="container">
+                <div class="row text-xs justify-content-between d-lg-flex d-none">
+                    <div class="col-lg-1">
+                        <div class="w-100 h-100">
+                            <img src="icons/main-icons/logo.svg" alt="" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="w-100 h-100">
+                            <p class="mb-0 d-flex  gap-2">
+                                <span><i class="fa-solid fa-location-dot"></i></span>
+                                <span>адрес Ферганская область, г. Фергана, ул. Ахмада Яссавий 7А</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="w-100 h-100">
+                            <a href="tel:+998901557888" class="d-flex gap-2">
+                                <span>
+                                    <i class="fa-solid fa-phone"></i>
+                                </span>
+                                <span>+998 90 155 78 88</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-xxl-2 col-lg-3">
+                        <div class="w-100 h-100">
+                            <a href="mailto:info@m5-holding.uz" class="d-flex gap-2">
+                                <span>
+                                    <i class="fa-solid fa-envelope"></i>
+                                </span>
+                                <span>
+                                    info@m5-holding.uz
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-1">
+                        <div class="w-100 h-100 d-flex  gap-2">
+                            <i class="fa-solid fa-magnifying-glass pt-1"></i>
+                            <div class="dropdown">
+                                <button class="border-0 bg-transparent p-0 text-white dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    RU<i class="fa-solid fa-angle-down ms-1"></i>
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Английский</a></li>
+                                    <li><a class="dropdown-item" href="#">Узбекский</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar  navbar-expand-lg">
+            <div class="container">
+                <div class="d-lg-none w-100 d-flex justify-content-between align-items-center">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="icons/main-icons/logo.svg" alt="" class="logo">
+                    </a>
+                    <div class="d-flex align-items-center gap-3">
+                        <i class="fa-solid fa-magnifying-glass  text-white"></i>
+                        <div class="dropdown">
+                            <button class="border-0 bg-transparent p-0 text-white dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                RU<i class="fa-solid fa-angle-down ms-1"></i>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Английский</a></li>
+                                <li><a class="dropdown-item" href="#">Узбекский</a></li>
+                            </ul>
+                        </div>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto py-3 gap-lg-5">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">О компании</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="catalog.html">Продукция</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html#contacts">Контакты</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html#filials">Филиалы</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="position-relative">
+            <div class="bg-overlay w-100 h-100 d-lg-none d-block position-absolute top-0 left-0 z-2"></div>
+            <img src="images/home-page/banner-img.png" alt="" class="img-fluid w-100 banner-img object-fit-cover">
+            <div class="position-absolute w-100 z-3 h-100 top-0 left-0 d-flex align-items-center">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="w-100">
+                                <h1 class="text-corp text-uppercase fw-bold text-2xl">
+                                    M5 Holding — Ваше безупречное торговое пространство
+                                </h1>
+                                <p class="text-uppercase fw-semibold text-corp text-xl">
+                                    M5 (Централизованная Пятерка) — ваш надежный партнер в создании
+                                    торговых точек премиум-класса «под ключ»
+                                </p>
+                                <p class="text-corp text-md">
+                                    От идеи до запуска — мы воплощаем ваши
+                                    мечты в реальность.
+                                </p>
+                                <a href="#" class="btn btn-outline-secondary">Оставить заявку</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5" style="background: url('images/home-page/section-bg-img.png') no-repeat center/cover;">
+            <div class="container">
+                <div class="bg-white px-xl-5 px-3 py-lg-5 py-4">
+                    <div class="row gx-lg-5 gx-0 gy-4">
+                        <div class="col-lg-6">
+                            <div class="w-100 bg-light-corp  h-100 px-lg-4 px-xl-5 px-3 py-5">
+                                <h3 class="text-2xl text-corp fw-semibold">
+                                    Проектирование с J-Art
+                                </h3>
+                                <p class="text-corp text-xl fw-semibold">
+                                    J-Art: Архитектура вашего успеха
+                                </p>
+                                <p class="text-sm lh-sm">
+                                    Вы планируете открыть гипермаркет, супермаркет, минимаркет или современный
+                                    торговый павильон? Подразделение J-Art в составе холдинга M5 — к вашим услугам.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="w-100 h-100">
+                                <img src="images/home-page/section-img-1.png" alt="" class="w-100 img-fluid h-100 object-fit-cover">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-lg-5 mt-1 gy-4">
+                        <div class="col-lg-4">
+                            <div class="w-100 pe-lg-5 border-lg-right">
+                                <p class="fw-bold text-md lh-sm">
+                                    Многолетний <br>
+                                    опыт
+                                </p>
+                                <p class="text-sm pe-lg-5">
+                                    Наша команда специализируется именно на создании коммерческих пространств.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="w-100 pe-lg-5 border-lg-right">
+                                <p class="fw-bold text-md lh-sm">
+                                    Эффективность <br> каждого метра
+                                </p>
+                                <p class="text-sm pe-lg-5">
+                                    Мы проектируем так, чтобы каждый сантиметр
+                                    вашей площади приносил прибыль.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="w-100 pe-lg-5">
+                                <p class="fw-bold text-md lh-sm">
+                                    Полный цикл <br> проектирования
+                                </p>
+                                <p class="text-sm pe-lg-5">
+                                    От концептуального дизайна до детальной план-
+                                    схемы и расстановки оборудования.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="pb-5 bg-white">
+            <div class="position-relative">
+                <img src="images/home-page/section-img-2.png" alt="" class="img-fluid w-100">
+                <h3 class="text-center text-white text-2xl position-absolute fw-semibold title-position">
+                    О компании
+                </h3>
+            </div>
+            <div class="mt-custom z-3 position-relative">
+                <div class="container">
+                    <div class="row justify-content-between">
+                        <div class="col-xxl-8 col-xl-9">
+                            <div class="w-100 position-relative">
+                                <img src="images/home-page/section-img-6.png" alt="" class="img-fluid d-xl-block d-none  position-absolute img-positioned">
+                                <div class="row justify-content-end">
+                                    <div class="col-xl-8">
+                                        <div class="w-100 text-dark-custom h-100 bg-light-blue px-lg-5 px-3 py-5">
+                                            <div class="py-lg-5">
+                                                <p class="lh-sm fw-semibold text-sm">M5 — это философия прочности и совершенства. Наша централизованная экосистема
+                                                    берет на себя все этапы реализации проекта: от первичной архитектуры и дизайна до
+                                                    финального запуска.</p>
+                                                <p class="fw-semibold text-md mt-4 lh-sm">Ваша задача — только выбрать локацию. Всё остальное сделаем мы.</p>
+                                                <p class="text-sm lh-sm">
+                                                    Ваша задача — только выбрать локацию. Создание безупречного торгового
+                                                    пространства — работа наших архитекторов.
+                                                </p>
+                                            </div>
+                                            <div class=" d-xl-none d-block mt-4 w-100">
+                                                <div class="row w-100">
+                                                    <div class="col-6">
+                                                        <div class="w-100 h-100 d-flex align-items-center">
+                                                            <img src="images/home-page/section-img-5.png" alt="" class="img-fluid">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-6">
+                                                        <div class="w-100 h-100 d-flex align-items-center">
+                                                            <img src="images/home-page/section-img-6.png" alt="" class="img-fluid">
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3">
+                            <div class="w-100 h-100 d-xl-flex d-none align-items-center justify-content-center">
+                                <img src="images/home-page/section-img-5.png" alt="" class="img-fluid img-size-sm object-fit-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="py-5 bg-main">
+            <div class="container">
+                <div class="row justify-content-between">
+                    <div class="col-lg-7">
+                        <div class="w-100 h-100 d-flex align-items-center">
+                            <div class="">
+                                <h3 class="text-corp mb-5 text-2xl fw-semibold">
+                                    Наши услуги
+                                </h3>
+                                <div class="border-bottom pb-4 mb-4">
+                                    <div class="row w-100">
+                                        <div class="col-lg-4">
+                                            <div class="w-100 h-100 d-flex align-items-center">
+                                                <p class="mb-0 text-md fw-semibold">
+                                                    Проектирование
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-7">
+                                            <div class="w-100">
+                                                <p class="mb-0 text-sm lh-sm">
+                                                    Создание идеальной концепции, архитектура и дизайн торговой точки.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="border-bottom pb-4 mb-4">
+                                    <div class="row w-100">
+                                        <div class="col-lg-4">
+                                            <div class="w-100 h-100 d-flex align-items-center">
+                                                <p class="mb-0 text-md fw-semibold">
+                                                    Оснащение
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-7">
+                                            <div class="w-100">
+                                                <p class="mb-0 text-sm lh-sm">
+                                                    Поставка промышленного оборудования от ведущих мировых
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="border-bottom pb-4 mb-4">
+                                    <div class="row w-100">
+                                        <div class="col-lg-4">
+                                            <div class="w-100 h-100 d-flex align-items-center">
+                                                <p class="mb-0 text-md fw-semibold">
+                                                    Документация
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-7">
+                                            <div class="w-100">
+                                                <p class="mb-0 text-sm lh-sm">
+                                                    Полное сопровождение: сертификация, лицензирование и
+                                                    согласование.
+
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="border-bottom pb-4 mb-4">
+                                    <div class="row w-100">
+                                        <div class="col-lg-4">
+                                            <div class="w-100 h-100 d-flex align-items-center">
+                                                <p class="mb-0 text-md fw-semibold">
+                                                    Монтаж
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-7">
+                                            <div class="w-100">
+                                                <p class="mb-0 text-sm lh-sm">
+                                                    Установка киосков и запуск всех систем в эксплуатацию.
+
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="w-100 h-100">
+                            <img src="images/home-page/section-img-7.png" alt="" class="img-fluid w-100">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-corp text-center text-white py-5">
+            <div class="container">
+                <h3 class="text-2xl">
+                    Технологическое превосходство и сервис
+                </h3>
+                <p class="text-md mb-5 lh-sm">
+                    Мы не просто строим — мы <br> управляем качеством
+                </p>
+                <div class="row gy-4 pb-lg-5">
+                    <div class="col-lg-4">
+                        <div class="w-100 h-100 bg-white p-3">
+                            <p class="d-flex justify-content-between gap-2">
+                                <span class="text-corp fw-bold text-xl">
+                                    Централизация
+                                </span>
+                                <img src="icons/pages-home/1.svg" alt="" class="icon-size-sm">
+                            </p>
+                            <p class="text-black text-start text-sm lh-sm mb-lg-5">
+                                Объединение всего торгового оборудования в единую сеть.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="w-100 h-100 bg-white p-3">
+                            <p class="d-flex justify-content-between gap-2">
+                                <span class="text-corp fw-bold text-xl">
+                                    Контроль
+                                </span>
+                                <img src="icons/pages-home/2.svg" alt="" class="icon-size-sm">
+                            </p>
+                            <p class="text-black text-start text-sm lh-sm mb-lg-5">
+                                Дистанционный мониторинг всех систем в режиме реального времени.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="w-100  h-100 bg-white p-3">
+                            <p class="d-flex justify-content-between gap-2">
+                                <span class="text-corp fw-bold text-xl">
+                                    Поддержка 24/7
+                                </span>
+                                <img src="icons/pages-home/3.svg" alt="" class="icon-size-sm">
+                            </p>
+                            <p class="text-black text-start text-sm lh-sm mb-lg-5">
+                                Круглосуточное сервисное обслуживание для бесперебойной
+                                работы вашего бизнеса.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="pb-custom bg-white">
+            <div class="position-relative ">
+                <div class="position-absolute z-2 w-100 box-info">
+                    <div class="container">
+                        <div class="bg-main p-lg-5 p-4">
+                            <h3 class="text-corp text-2xl mb-4 fw-semibold">Международная экспертиза</h3>
+                            <p class="lh-sm text-sm">Учитесь и растите вместе с нами! Мы организуем обмен опытом в сфере ритейла по
+                                всему миру. Хотите лично посетить заводы-изготовители и увидеть процесс производства
+                                оборудования? Мы организуем эту поездку для вас и вашей команды.</p>
+                        </div>
+                    </div>
+                </div>
+                <img src="images/home-page/section-img-3.png" alt="" class="img-fluid w-100 h-300 object-fit-cover">
+            </div>
+        </section>
+        <section class="position-relative py-5" style="background: url('images/home-page/section-bg-img-2.png') no-repeat bottom/cover;">
+            <div class="container py-lg-5">
+                <h3 class="text-corp mb-4 fw-semibold text-center text-2xl">Наши преимущества</h3>
+                <p class="text-center text-md mb-lg-5 mb-3 fw-medium">Почему с нами удобно и безопасно работать</p>
+                <div class="row gx-lg-5 gy-5 my-lg-5">
+                    <div class="col-lg-6">
+                        <div class="w-100 h-100 bg-white-opacity p-4  border-element-left position-relative">
+                            <div class="d-flex gap-3 align-items-center align-items-lg-start">
+                                <img src="icons/pages-home/4.svg" alt="" class="icon-size-md">
+                                <div class="">
+                                    <p class="fw-semibold text-md mb-lg-3 mb-0">Централизация 5-в-1</p>
+                                    <p class="text-sm lh-sm d-lg-block d-none">
+                                        Мы объединяем все процессы (дизайн, поставка, монтаж,
+                                        лицензии, сервис) в одну экосистему. Вам не нужно искать 5 разных подрядчиков.
+                                    </p>
+                                </div>
+                            </div>
+                            <p class="text-sm lh-sm d-lg-none mt-4">
+                                Мы объединяем все процессы (дизайн, поставка, монтаж,
+                                лицензии, сервис) в одну экосистему. Вам не нужно искать 5 разных подрядчиков.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="w-100 h-100 bg-white-opacity p-4  border-element-left position-relative">
+                            <div class="d-flex gap-3 align-items-center align-items-lg-start">
+                                <img src="icons/pages-home/5.svg" alt="" class="icon-size-md">
+                                <div class="">
+                                    <p class="fw-semibold text-md mb-lg-3 mb-0">Мировые стандарты</p>
+                                    <p class="text-sm lh-sm d-lg-block d-none">
+                                        Поставляем оборудование напрямую от ведущих
+                                        глобальных производителей.
+                                    </p>
+                                </div>
+                            </div>
+                            <p class="text-sm lh-sm d-lg-none mt-4">
+                                Поставляем оборудование напрямую от ведущих
+                                глобальных производителей.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="w-100 h-100 bg-white-opacity p-4  border-element-left position-relative">
+                            <div class="d-flex gap-3 align-items-center align-items-lg-start">
+                                <img src="icons/pages-home/6.svg" alt="" class="icon-size-md">
+                                <div class="">
+                                    <p class="fw-semibold text-md mb-lg-3 mb-0">Скорость и легальность</p>
+                                    <p class="text-sm lh-sm d-lg-block d-none">
+                                        Берем на себя всю «бумажную» работу — от
+                                        сертификации до получения лицензий.
+                                    </p>
+                                </div>
+                            </div>
+                            <p class="text-sm lh-sm d-lg-none mt-4">
+                                Берем на себя всю «бумажную» работу — от
+                                сертификации до получения лицензий.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="w-100 h-100 bg-white-opacity p-4  border-element-left position-relative">
+                            <div class="d-flex gap-3 align-items-center align-items-lg-start">
+                                <img src="icons/pages-home/7.svg" alt="" class="icon-size-md">
+                                <div class="">
+                                    <p class="fw-semibold text-md mb-lg-3 mb-0">Прозрачный контроль</p>
+                                    <p class="text-sm lh-sm d-lg-block d-none">
+                                        Система дистанционного мониторинга позволяет вам
+                                        видеть работу оборудования из любой точки мира.
+                                    </p>
+                                </div>
+                            </div>
+                            <p class="text-sm lh-sm d-lg-none mt-4">
+                                Система дистанционного мониторинга позволяет вам
+                                видеть работу оборудования из любой точки мира.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-corp py-5">
+            <div class="container">
+                <h3 class="py-lg-5 mb-lg-0 mb-5 text-center text-white text-2xl">Вопросы и ответы (FAQ)</h3>
+                <div class="accordion accordion-flush" id="accordionFlushExample">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false"
+                                aria-controls="flush-collapseOne">
+                                С какими форматами бизнеса вы работаете?
+                            </button>
+                        </h2>
+                        <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">Мы создаем торговые точки любого
+                                масштаба: от компактных киосков и павильонов до крупных супермаркетов и
+                                гипермаркетов.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false"
+                                aria-controls="flush-collapseTwo">
+                                Что входит в понятие «объект под ключ»?
+                            </button>
+                        </h2>
+                        <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the second item’s
+                                accordion body.
+                                Let’s imagine this being filled with some actual content.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false"
+                                aria-controls="flush-collapseThree">
+                                Как обеспечивается сервисное обслуживание?
+                            </button>
+                        </h2>
+                        <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the third item’s
+                                accordion body.
+                                Nothing more exciting happening here in terms of content, but just filling up the space to make it look, at least at first glance, a bit more representative of how this
+                                would look in a
+                                real-world application.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false"
+                                aria-controls="flush-collapseFour">
+                                Можно ли заказать только проект в J-Art без закупа оборудования?
+                            </button>
+                        </h2>
+                        <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the second item’s
+                                accordion body.
+                                Let’s imagine this being filled with some actual content.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFive" aria-expanded="false"
+                                aria-controls="flush-collapseFive">
+                                Организуете ли вы обучение для персонала?
+                            </button>
+                        </h2>
+                        <div id="flush-collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the third item’s
+                                accordion body.
+                                Nothing more exciting happening here in terms of content, but just filling up the space to make it look, at least at first glance, a bit more representative of how this
+                                would look in a
+                                real-world application.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5 bg-white">
+            <div class="container">
+                <div class="row gy-4">
+                    <div class="col-lg-5">
+                        <div class="w-100 h-100 bg-light-corp-2 px-lg-5 py-5 px-3">
+                            <h3 class="text-corp fw-semibold text-2xl">
+                                M5 — бренд, создающий премиум-качество.
+                            </h3>
+                            <p class="text-sm">
+                                Прочность и совершенство — наши
+                                главные ориентиры. Мы работаем для того, чтобы вы могли гордиться финальным
+                                результатом.
+                            </p>
+                            <p class="fw-semibold text-md">Готовы начать проект?</p>
+                            <a href="#" class="btn btn-outline-secondary">
+                                Связаться с экспертом M5
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <img src="images/home-page/section-img-4.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-corp py-5 text-white text-sm">
+        <div class="container">
+            <div class=" border-bottom border-light">
+                <div class="row gy-5 justify-content-between ">
+                    <div class="col-xl-3 col-lg-6">
+                        <div class="w-100">
+                            <p class="fw-semibold">
+                                Навигация
+                            </p>
+                            <ul class="list-unstyled mb-0">
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Главная
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        О компании
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Наша продукция
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Контакты
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-6">
+                        <div class="w-100">
+                            <p class="fw-semibold">
+                                Продукция
+                            </p>
+                            <ul class="list-unstyled mb-0">
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Холодильное оборудование
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Торговое оборудование
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Аксессуары
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Кассовые боксы и прилавки
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-6">
+                        <div class="w-100 pe-lg-5">
+                            <p class="fw-semibold">
+                                Сервис и поддержка
+                            </p>
+                            <ul class="list-unstyled mb-0">
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Найти авторизованный сервисный центр
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Скачайте документы и рекламные материалы
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        Сообщите о неисправности оборудования 
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-6">
+                        <div class="w-100">
+                            <p class="fw-semibold">
+                                Социальные сети
+                            </p>
+                            <ul class="list-unstyled mb-0">
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        <i class="fa-brands fa-telegram"></i> Telegram
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        <i class="fa-brands fa-facebook"></i>
+                                        Facebook
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="mb-3 d-block">
+                                        <i class="fa-brands fa-instagram"></i>
+                                        Instagram
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <a href="tel:+998901557888" class="text-xl d-block text-lg-end text-center mt-lg-5">+998 90 155 78 88</a>
+
+            </div>
+            <img src="icons/main-icons/logo.svg" alt="" class="mt-5 mb-3">
+            <p class="d-flex gap-1">
+                <i class="fa-regular fa-copyright"></i>
+                <span>2026 Авторские права M5 HOLDING.. <br>
+                    Все права защищены.</span>
+            </p>
+            <p>
+                Ферганская область, г. Фергана, ул. Ахмада Яссавий 7А
+            </p>
+            <ul class="list-unstyled">
+                <li>
+                    <a href="#">
+                        Политика конфиденциальности
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        Политика обработки персональных данных.
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        Товар сертифицирован.
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        Услуги лицензированы
+                    </a>
+                </li>
+            </ul>
+            <p>
+                При использовании материалов сайта ссылка обязательна.
+            </p>
+            <p>
+                Если Вы заметили ошибку или опечатку, выделите некорректную часть текста на странице и нажмите Ctrl+Enter, чтобы уведомить нас об этом.
+            </p>
+        </div>
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://kit.fontawesome.com/ab16f4767e.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
